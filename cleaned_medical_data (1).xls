@@ -1,0 +1,6 @@
+Patient_ID,Name,Age,Gender,Disease,Blood_Pressure
+1,Ravi,25.0,Male,Diabetes,120.0
+2,Sita,65.0,Female,Hypertension,140.0
+3,Ravi,25.0,Male,Diabetes,120.0
+5,Priya,30.0,Female,Unknown,130.0
+6,Kiran,45.0,Male,Diabetes,138.0
